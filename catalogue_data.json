@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:38:18.846423+00:00",
+  "generatedAt": "2026-12-07T09:34:50.709761+00:00",
   "items": [
     {
       "id": "homePage",
@@ -14,8 +14,24 @@
       "kind": "project",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-05T08:53:14",
+      "lastCommit": "2026-12-06T08:38:54",
       "createdAt": "2025-06-03T17:54:09Z"
+    },
+    {
+      "id": "SoccerScores",
+      "title": "SoccerScores",
+      "oneLiner": "U15 Boys EMSA standings, refreshed Saturday evenings",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://github.com/kylemath/SoccerScores",
+      "githubUrl": "https://github.com/kylemath/SoccerScores",
+      "screenshot": "",
+      "status": null,
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-06T08:38:22",
+      "createdAt": "2026-11-29T00:21:48Z"
     },
     {
       "id": "Psych302-305-KyleMathewson",
@@ -32,22 +48,6 @@
       "repoTopics": [],
       "lastCommit": "2026-12-02T22:03:03",
       "createdAt": "2026-09-01T22:38:56Z"
-    },
-    {
-      "id": "SoccerScores",
-      "title": "SoccerScores",
-      "oneLiner": "U15 Boys EMSA standings, refreshed Saturday evenings",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://github.com/kylemath/SoccerScores",
-      "githubUrl": "https://github.com/kylemath/SoccerScores",
-      "screenshot": "",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-11-29T08:25:28",
-      "createdAt": "2026-11-29T00:21:48Z"
     },
     {
       "id": "MusicPlayer",

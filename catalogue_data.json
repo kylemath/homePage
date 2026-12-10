@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-09T12:26:39.730788+00:00",
+  "generatedAt": "2026-12-10T15:09:18.588454+00:00",
   "items": [
+    {
+      "id": "EEGEdu",
+      "title": "EEGEdu",
+      "oneLiner": "An interactive website to learn about brain waves",
+      "categories": [
+        "eeg",
+        "education",
+        "neuroscience"
+      ],
+      "tags": [
+        "eeg",
+        "education",
+        "neuroscience"
+      ],
+      "demoUrl": "https://eegedu.com/",
+      "githubUrl": "https://github.com/kylemath/EEGEdu",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGEdu/master/screenshot.png",
+      "status": "published",
+      "kind": "page",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "bci",
+        "brain-waves",
+        "curriculum",
+        "data-analysis",
+        "data-visualization",
+        "ecg",
+        "educational",
+        "eeg",
+        "eeg-data",
+        "frequency-domain",
+        "js",
+        "muse",
+        "muse-data",
+        "muse-headsets",
+        "muse-lsl",
+        "neuroscience-methods",
+        "neurotech",
+        "openbci",
+        "plotting",
+        "react-native"
+      ],
+      "lastCommit": "2026-12-09T21:14:42",
+      "createdAt": "2019-11-28T19:14:15Z"
+    },
     {
       "id": "homePage",
       "title": "homePage",
@@ -14,7 +59,7 @@
       "kind": "project",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-08T11:44:06",
+      "lastCommit": "2026-12-09T12:27:20",
       "createdAt": "2025-06-03T17:54:09Z"
     },
     {
@@ -158,51 +203,6 @@
       "repoTopics": [],
       "lastCommit": "2026-11-15T08:34:27",
       "createdAt": "2025-12-04T22:41:02Z"
-    },
-    {
-      "id": "EEGEdu",
-      "title": "EEGEdu",
-      "oneLiner": "An interactive website to learn about brain waves",
-      "categories": [
-        "eeg",
-        "education",
-        "neuroscience"
-      ],
-      "tags": [
-        "eeg",
-        "education",
-        "neuroscience"
-      ],
-      "demoUrl": "https://eegedu.com/",
-      "githubUrl": "https://github.com/kylemath/EEGEdu",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGEdu/master/screenshot.png",
-      "status": "published",
-      "kind": "page",
-      "topicHierarchy": [],
-      "repoTopics": [
-        "bci",
-        "brain-waves",
-        "curriculum",
-        "data-analysis",
-        "data-visualization",
-        "ecg",
-        "educational",
-        "eeg",
-        "eeg-data",
-        "frequency-domain",
-        "js",
-        "muse",
-        "muse-data",
-        "muse-headsets",
-        "muse-lsl",
-        "neuroscience-methods",
-        "neurotech",
-        "openbci",
-        "plotting",
-        "react-native"
-      ],
-      "lastCommit": "2026-11-14T23:12:17",
-      "createdAt": "2019-11-28T19:14:15Z"
     },
     {
       "id": "EEGVideo",

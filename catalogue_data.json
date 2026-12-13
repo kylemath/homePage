@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-12T15:27:14.241360+00:00",
+  "generatedAt": "2026-12-13T14:14:49.325698+00:00",
   "items": [
+    {
+      "id": "Psych302-305-KyleMathewson",
+      "title": "Psych302-305-KyleMathewson",
+      "oneLiner": "Test",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://kylemath.github.io/Psych302-305-KyleMathewson/",
+      "githubUrl": "https://github.com/kylemath/Psych302-305-KyleMathewson",
+      "screenshot": "images/repos/Psych302-305-KyleMathewson.jpg",
+      "status": null,
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-13T03:56:51",
+      "createdAt": "2026-09-01T22:38:56Z"
+    },
     {
       "id": "homePage",
       "title": "homePage",
@@ -14,7 +30,7 @@
       "kind": "project",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-11T16:10:38",
+      "lastCommit": "2026-12-12T15:27:56",
       "createdAt": "2025-06-03T17:54:09Z"
     },
     {
@@ -77,22 +93,6 @@
       "repoTopics": [],
       "lastCommit": "2026-12-06T08:38:22",
       "createdAt": "2026-11-29T00:21:48Z"
-    },
-    {
-      "id": "Psych302-305-KyleMathewson",
-      "title": "Psych302-305-KyleMathewson",
-      "oneLiner": "Test",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://kylemath.github.io/Psych302-305-KyleMathewson/",
-      "githubUrl": "https://github.com/kylemath/Psych302-305-KyleMathewson",
-      "screenshot": "images/repos/Psych302-305-KyleMathewson.jpg",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-02T22:03:03",
-      "createdAt": "2026-09-01T22:38:56Z"
     },
     {
       "id": "MusicPlayer",

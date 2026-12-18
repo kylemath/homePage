@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-17T06:58:31.418286+00:00",
+  "generatedAt": "2026-12-18T06:21:36.912514+00:00",
   "items": [
+    {
+      "id": "cursor-launcher",
+      "title": "Cursor Launcher",
+      "oneLiner": "An easy to launch web interface to open cursor workspaces with cards",
+      "categories": [
+        "coding",
+        "workflow",
+        "cursor"
+      ],
+      "tags": [
+        "coding",
+        "workflow",
+        "cursor"
+      ],
+      "demoUrl": "https://github.com/kylemath/cursor-launcher",
+      "githubUrl": "https://github.com/kylemath/kyProjects",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/cursor-launcher/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-17T19:11:56",
+      "createdAt": "2026-02-04T23:08:58Z"
+    },
     {
       "id": "homePage",
       "title": "homePage",
@@ -14,7 +38,7 @@
       "kind": "project",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-16T12:09:37",
+      "lastCommit": "2026-12-17T06:59:22",
       "createdAt": "2025-06-03T17:54:09Z"
     },
     {
@@ -484,30 +508,6 @@
       "repoTopics": [],
       "lastCommit": "2026-10-03T21:10:36",
       "createdAt": "2026-10-03T21:09:57Z"
-    },
-    {
-      "id": "cursor-launcher",
-      "title": "Cursor Launcher",
-      "oneLiner": "An easy to launch web interface to open cursor workspaces with cards",
-      "categories": [
-        "coding",
-        "workflow",
-        "cursor"
-      ],
-      "tags": [
-        "coding",
-        "workflow",
-        "cursor"
-      ],
-      "demoUrl": "https://github.com/kylemath/cursor-launcher",
-      "githubUrl": "https://github.com/kylemath/cursor-launcher",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/cursor-launcher/main/screenshot.png",
-      "status": "published",
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-10-03T19:45:34",
-      "createdAt": "2026-02-04T23:08:58Z"
     },
     {
       "id": "cantillate",

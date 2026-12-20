@@ -1,6 +1,491 @@
 {
-  "generatedAt": "2026-12-19T05:59:04.399940+00:00",
+  "generatedAt": "2026-12-20T05:59:02.597506+00:00",
   "items": [
+    {
+      "id": "kylemath",
+      "title": "kylemath",
+      "oneLiner": "GitHub profile",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://github.com/kylemath/kylemath",
+      "githubUrl": "https://github.com/kylemath/kylemath",
+      "screenshot": "images/repos/kylemath.jpg",
+      "status": null,
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T05:46:22",
+      "createdAt": "2026-09-05T03:32:17Z"
+    },
+    {
+      "id": "quickNotes",
+      "title": "QuickNotes",
+      "oneLiner": "Quick note taking",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "http://kylemath.github.io/quickNotes/",
+      "githubUrl": "https://github.com/kylemath/quickNotes",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/quickNotes/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T05:14:36",
+      "createdAt": "2026-12-20T05:13:36Z"
+    },
+    {
+      "id": "EEGFound",
+      "title": "EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models",
+      "oneLiner": "Empirical, psychometric, and white-box mechanistic audit of five open-weight EEG foundation models against modern psychophysiological pipelines across human EEG cohorts.",
+      "categories": [
+        "science",
+        "neuroscience",
+        "eeg",
+        "foundation-models",
+        "interpretability"
+      ],
+      "tags": [
+        "science",
+        "neuroscience",
+        "eeg",
+        "foundation-models",
+        "interpretability"
+      ],
+      "demoUrl": "https://github.com/kylemath/EEGFound",
+      "githubUrl": "https://github.com/kylemath/EEGFound",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGFound/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "eeg",
+        "foundation-models",
+        "mechanistic-interpretability",
+        "neuroscience",
+        "project-science",
+        "psychophysiology"
+      ],
+      "lastCommit": "2026-12-20T03:26:00",
+      "createdAt": "2026-12-18T21:56:27Z"
+    },
+    {
+      "id": "cantillate",
+      "title": "Cantillate",
+      "oneLiner": "Cantillation practice for torah reading",
+      "categories": [
+        "webpage",
+        "audio",
+        "torah"
+      ],
+      "tags": [
+        "webpage",
+        "audio",
+        "torah"
+      ],
+      "demoUrl": "https://kylemath.github.io/cantillate/",
+      "githubUrl": "https://github.com/kylemath/cantillate",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/cantillate/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T03:01:28",
+      "createdAt": "2026-07-17T19:02:01Z"
+    },
+    {
+      "id": "nehiyoMTB",
+      "title": "NehiyoMTB Trail Signs",
+      "oneLiner": "Nehiyawewin (Plains Cree) trail signs for Edmonton area mountain bike trails, 3D printed with bilingual syllabics",
+      "categories": [
+        "3dPrinting",
+        "wayfinding",
+        "cree",
+        "trails"
+      ],
+      "tags": [
+        "cree",
+        "3dprinting",
+        "trails",
+        "syllabics",
+        "bilingual"
+      ],
+      "demoUrl": "https://kylemath.github.io/nehiyoMTB",
+      "githubUrl": "https://github.com/kylemath/nehiyoMTB",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/nehiyoMTB/main/screenshot.png",
+      "status": "published",
+      "kind": "collection",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T02:54:09",
+      "createdAt": "2021-10-14T14:30:20Z"
+    },
+    {
+      "id": "FreeThrowEEG",
+      "title": "Free Throw Eeg",
+      "oneLiner": "This program records your brain activity while shooting free throws, helping you understand your mental state during successful and unsuccessful shots.",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://kylemath.github.io/FreethrowEEG",
+      "githubUrl": "https://github.com/kylemath/FreethrowEEG",
+      "screenshot": "https://kylemath.github.io/FreethrowEEG/screenshot.png",
+      "status": "active",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T02:51:29",
+      "createdAt": "2025-02-25T19:04:30Z"
+    },
+    {
+      "id": "voice2print",
+      "title": "Voice2print",
+      "oneLiner": "An AI-assisted parametric 3D modeling project that uses voice prompting and natural language to generate custom OpenSCAD designs and 3D printable models. This repository contains a diverse collection of functional 3D printed parts created through conversational design with AI.",
+      "categories": [
+        "3dPrinting",
+        "AI"
+      ],
+      "tags": [
+        "3dPrinting",
+        "AI"
+      ],
+      "demoUrl": "https://kylemath.github.io/voice2print",
+      "githubUrl": "https://github.com/kylemath/voice2print",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/voice2print/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T02:42:43",
+      "createdAt": "2025-01-05T06:32:01Z"
+    },
+    {
+      "id": "MuseChromeExtension",
+      "title": "Muse S Athena \u2014 Brain & Computer-Use Sync Chrome Extension",
+      "oneLiner": "Manifest V3 Chrome Extension that synchronizes Muse S Athena EEG, fNIRS (HbO2/HHb/HbT), PPG heart rate/HRV, and IMU telemetry with computer-use events and screenshots.",
+      "categories": [
+        "neuroscience",
+        "eeg",
+        "fnirs",
+        "chrome-extension",
+        "muse",
+        "web-bluetooth"
+      ],
+      "tags": [
+        "neuroscience",
+        "eeg",
+        "fnirs",
+        "chrome-extension",
+        "muse",
+        "web-bluetooth"
+      ],
+      "demoUrl": "https://github.com/kylemath/MuseChromeExtension",
+      "githubUrl": "https://github.com/kylemath/MuseChromeExtension",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/MuseChromeExtension/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "chrome-extension",
+        "eeg",
+        "fnirs",
+        "muse",
+        "project-hardware",
+        "project-science",
+        "web-bluetooth"
+      ],
+      "lastCommit": "2026-12-20T02:35:08",
+      "createdAt": "2026-12-20T02:31:06Z"
+    },
+    {
+      "id": "EEGVideo",
+      "title": "EEGVideo",
+      "oneLiner": "Record EEG while watching a synced video",
+      "categories": [
+        "webpage",
+        "eeg",
+        "video"
+      ],
+      "tags": [
+        "webpage",
+        "eeg",
+        "video"
+      ],
+      "demoUrl": "https://github.com/kylemath/EEGVideo",
+      "githubUrl": "https://github.com/kylemath/EEGVideo",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGVideo/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T02:32:54",
+      "createdAt": "2026-03-09T20:11:16Z"
+    },
+    {
+      "id": "kyProjects",
+      "title": "kyProjects",
+      "oneLiner": "Local project launcher and public GitHub showcase with offline, private repo, IDE, and dev-server workflows",
+      "categories": [
+        "coding",
+        "workflow",
+        "launcher"
+      ],
+      "tags": [
+        "coding",
+        "workflow",
+        "launcher"
+      ],
+      "demoUrl": "https://kylemath.github.io/kyProjects/",
+      "githubUrl": "https://github.com/kylemath/kyProjects",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/kyProjects/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T01:55:36",
+      "createdAt": "2026-02-04T23:08:58Z"
+    },
+    {
+      "id": "MusicVideoGen",
+      "title": "Music Video Storyboard Studio",
+      "oneLiner": "Local web studio for turning an audio track into a complete AI-generated music video with storyboards, keyframes, Gemini video animation, lip-sync, and final MP4 assembly.",
+      "categories": [
+        "ai",
+        "video",
+        "music",
+        "gemini",
+        "tools"
+      ],
+      "tags": [
+        "ai",
+        "video",
+        "music",
+        "gemini",
+        "tools"
+      ],
+      "demoUrl": "https://github.com/kylemath/MusicVideoGen",
+      "githubUrl": "https://github.com/kylemath/MusicVideoGen",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/MusicVideoGen/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "ai",
+        "gemini",
+        "music",
+        "project-tools",
+        "video"
+      ],
+      "lastCommit": "2026-12-20T01:43:17",
+      "createdAt": "2026-12-20T01:43:18Z"
+    },
+    {
+      "id": "IndependentResearchCourse",
+      "title": "IndependentResearchCourse",
+      "oneLiner": "Paperwork and details for independent research students",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://github.com/kylemath/IndependentResearchCourse",
+      "githubUrl": "https://github.com/kylemath/IndependentResearchCourse",
+      "screenshot": "",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T01:41:52",
+      "createdAt": "2026-12-20T01:41:57Z"
+    },
+    {
+      "id": "stroop",
+      "title": "Stroop Test Stimulus Sheets",
+      "oneLiner": "Printable Stroop test stimulus sheet generator with timer, p5.js reaction-time starter, and Hedge et al. (2018) reliability reanalysis.",
+      "categories": [
+        "psychology",
+        "stroop",
+        "cognitive-science",
+        "teaching",
+        "webapp"
+      ],
+      "tags": [
+        "psychology",
+        "stroop",
+        "cognitive-science",
+        "teaching",
+        "webapp"
+      ],
+      "demoUrl": "https://kylemath.github.io/stroop/",
+      "githubUrl": "https://github.com/kylemath/stroop",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/stroop/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "cognitive-science",
+        "project-science",
+        "psychology",
+        "stroop",
+        "teaching",
+        "webapp"
+      ],
+      "lastCommit": "2026-12-20T01:34:22",
+      "createdAt": "2026-12-20T01:34:23Z"
+    },
+    {
+      "id": "sillyNosesAR",
+      "title": "SillyNosesAR",
+      "oneLiner": "Try on silly noses and hats",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://kylemath/github.io/sillyNosesAr",
+      "githubUrl": "https://github.com/kylemath/sillyNosesAR",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/sillyNosesAR/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T01:32:24",
+      "createdAt": "2026-12-20T01:32:13Z"
+    },
+    {
+      "id": "imwisaiswim",
+      "title": "IMWISAISWIM: I Mean What I Say And I Say What I Mean",
+      "oneLiner": "A bidirectional philosophy-of-science evaluation framework and interactive audit workbench for autonomous scientific AI agents on human EEG multi-analyst benchmarks.",
+      "categories": [
+        "science",
+        "ai-agents",
+        "eeg",
+        "meta-science",
+        "evaluation"
+      ],
+      "tags": [
+        "science",
+        "ai-agents",
+        "eeg",
+        "meta-science",
+        "evaluation"
+      ],
+      "demoUrl": "https://kylemath.github.io/imwisaiswim/",
+      "githubUrl": "https://github.com/kylemath/imwisaiswim",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/imwisaiswim/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "ai-agents",
+        "eeg",
+        "meta-science",
+        "project-science",
+        "project-tools"
+      ],
+      "lastCommit": "2026-12-20T00:32:18",
+      "createdAt": "2026-12-20T00:32:19Z"
+    },
+    {
+      "id": "platos_cave_sim",
+      "title": "Plato's Cave Sim",
+      "oneLiner": "Multi-level computational epistemology and evolutionary civilization simulator with a retro sandboxed CRT terminal.",
+      "categories": [
+        "epistemology",
+        "simulation",
+        "agent-based-modeling",
+        "evolution",
+        "science",
+        "retro-terminal"
+      ],
+      "tags": [
+        "epistemology",
+        "simulation",
+        "agent-based-modeling",
+        "evolution",
+        "science",
+        "retro-terminal"
+      ],
+      "demoUrl": "https://kylemath.github.io/platos_cave_sim/",
+      "githubUrl": "https://github.com/kylemath/platos_cave_sim",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/platos_cave_sim/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "agent-based-modeling",
+        "epistemology",
+        "project-science",
+        "project-simulation",
+        "python",
+        "retro-terminal"
+      ],
+      "lastCommit": "2026-12-20T00:28:48",
+      "createdAt": "2026-12-20T00:13:16Z"
+    },
+    {
+      "id": "eegLearningRateMeta",
+      "title": "EegLearningRateMeta",
+      "oneLiner": "eegLearningRate Metaanalysis",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://github.com/kylemath/eegLearningRateMeta",
+      "githubUrl": "https://github.com/kylemath/eegLearningRateMeta",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/eegLearningRateMeta/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-19T23:24:07",
+      "createdAt": "2026-12-19T20:01:06Z"
+    },
+    {
+      "id": "GraphColourDeductiveSolver",
+      "title": "Deductive Lean 4 Proof of the Four-Colour Theorem",
+      "oneLiner": "Deductive Lean 4 formalization of the Four-Colour Theorem on SimpleGraph via single-triangle K3 tangle synthesis (633 RSST configurations, 35 discharging schemas) and an interactive proof blueprint",
+      "categories": [
+        "lean4",
+        "four-colour-theorem",
+        "formal-verification",
+        "graph-theory",
+        "combinatorics",
+        "interactive-theorem-proving"
+      ],
+      "tags": [
+        "lean4",
+        "four-colour-theorem",
+        "formal-verification",
+        "graph-theory",
+        "combinatorics",
+        "interactive-theorem-proving"
+      ],
+      "demoUrl": "https://github.com/kylemath/GraphColourDeductiveSolver",
+      "githubUrl": "https://github.com/kylemath/GraphColourDeductiveSolver",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/GraphColourDeductiveSolver/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "combinatorics",
+        "formal-verification",
+        "four-colour-theorem",
+        "graph-theory",
+        "interactive-theorem-proving",
+        "lean4",
+        "project-math",
+        "project-science"
+      ],
+      "lastCommit": "2026-12-19T22:57:24",
+      "createdAt": "2026-05-14T20:51:23Z"
+    },
+    {
+      "id": "homePage",
+      "title": "homePage",
+      "oneLiner": "Main homepage for kylemathewson.com and helper scripts",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://github.com/kylemath/homePage",
+      "githubUrl": "https://github.com/kylemath/homePage",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/homePage/main/screenshot.png",
+      "status": null,
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-19T05:59:41",
+      "createdAt": "2025-06-03T17:54:09Z"
+    },
     {
       "id": "vision-modeling-course",
       "title": "Vision Modeling Course",
@@ -16,46 +501,6 @@
       "repoTopics": [],
       "lastCommit": "2026-12-18T22:24:38",
       "createdAt": "2026-12-18T22:24:26Z"
-    },
-    {
-      "id": "homePage",
-      "title": "homePage",
-      "oneLiner": "Main homepage for kylemathewson.com and helper scripts",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://github.com/kylemath/homePage",
-      "githubUrl": "https://github.com/kylemath/homePage",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/homePage/main/screenshot.png",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-18T06:22:22",
-      "createdAt": "2025-06-03T17:54:09Z"
-    },
-    {
-      "id": "cursor-launcher",
-      "title": "Cursor Launcher",
-      "oneLiner": "An easy to launch web interface to open cursor workspaces with cards",
-      "categories": [
-        "coding",
-        "workflow",
-        "cursor"
-      ],
-      "tags": [
-        "coding",
-        "workflow",
-        "cursor"
-      ],
-      "demoUrl": "https://github.com/kylemath/cursor-launcher",
-      "githubUrl": "https://github.com/kylemath/kyProjects",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/cursor-launcher/main/screenshot.png",
-      "status": "published",
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-17T19:11:56",
-      "createdAt": "2026-02-04T23:08:58Z"
     },
     {
       "id": "4Square",
@@ -261,30 +706,6 @@
       "createdAt": "2025-12-04T22:41:02Z"
     },
     {
-      "id": "EEGVideo",
-      "title": "EEGVideo",
-      "oneLiner": "Record EEG while watching a synced video",
-      "categories": [
-        "webpage",
-        "eeg",
-        "video"
-      ],
-      "tags": [
-        "webpage",
-        "eeg",
-        "video"
-      ],
-      "demoUrl": "https://github.com/kylemath/EEGVideo",
-      "githubUrl": "https://github.com/kylemath/EEGVideo",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGVideo/main/screenshot.png",
-      "status": "published",
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-11-13T00:26:20",
-      "createdAt": "2026-03-09T20:11:16Z"
-    },
-    {
       "id": "BrainGames",
       "title": "BrainGames",
       "oneLiner": "Brains for your games",
@@ -379,33 +800,6 @@
       "createdAt": "2026-10-29T04:37:53Z"
     },
     {
-      "id": "nehiyoMTB",
-      "title": "NehiyoMTB Trail Signs",
-      "oneLiner": "Nehiyawewin (Plains Cree) trail signs for Edmonton area mountain bike trails, 3D printed with bilingual syllabics",
-      "categories": [
-        "3dPrinting",
-        "wayfinding",
-        "cree",
-        "trails"
-      ],
-      "tags": [
-        "cree",
-        "3dprinting",
-        "trails",
-        "syllabics",
-        "bilingual"
-      ],
-      "demoUrl": "https://kylemath.github.io/nehiyoMTB",
-      "githubUrl": "https://github.com/kylemath/nehiyoMTB",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/nehiyoMTB/main/screenshot.png",
-      "status": "published",
-      "kind": "collection",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-10-19T00:25:55",
-      "createdAt": "2021-10-14T14:30:20Z"
-    },
-    {
       "id": "GraphColourRLArena",
       "title": "GraphColourRLArena",
       "oneLiner": "RL Arena to train and test graph colouring bots",
@@ -436,22 +830,6 @@
       "repoTopics": [],
       "lastCommit": "2026-10-15T05:59:08",
       "createdAt": "2026-10-15T05:41:42Z"
-    },
-    {
-      "id": "kylemath",
-      "title": "kylemath",
-      "oneLiner": "GitHub profile",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://github.com/kylemath/kylemath",
-      "githubUrl": "https://github.com/kylemath/kylemath",
-      "screenshot": "images/repos/kylemath.jpg",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-10-12T19:15:01",
-      "createdAt": "2026-09-05T03:32:17Z"
     },
     {
       "id": "Jaxercise",
@@ -524,30 +902,6 @@
       "repoTopics": [],
       "lastCommit": "2026-10-03T21:10:36",
       "createdAt": "2026-10-03T21:09:57Z"
-    },
-    {
-      "id": "cantillate",
-      "title": "Cantillate",
-      "oneLiner": "Cantillation practice for torah reading",
-      "categories": [
-        "webpage",
-        "audio",
-        "torah"
-      ],
-      "tags": [
-        "webpage",
-        "audio",
-        "torah"
-      ],
-      "demoUrl": "https://kylemath.github.io/cantillate/",
-      "githubUrl": "https://github.com/kylemath/cantillate",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/cantillate/main/screenshot.png",
-      "status": "published",
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-10-03T19:38:59",
-      "createdAt": "2026-07-17T19:02:01Z"
     },
     {
       "id": "abcovid",
@@ -798,28 +1152,6 @@
       "repoTopics": [],
       "lastCommit": "2026-09-27T18:23:22",
       "createdAt": "2026-09-27T18:23:13Z"
-    },
-    {
-      "id": "voice2print",
-      "title": "Voice2print",
-      "oneLiner": "An AI-assisted parametric 3D modeling project that uses voice prompting and natural language to generate custom OpenSCAD designs and 3D printable models. This repository contains a diverse collection of functional 3D printed parts created through conversational design with AI.",
-      "categories": [
-        "3dPrinting",
-        "AI"
-      ],
-      "tags": [
-        "3dPrinting",
-        "AI"
-      ],
-      "demoUrl": "https://kylemath.github.io/voice2print",
-      "githubUrl": "https://github.com/kylemath/voice2print",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/voice2print/main/screenshot.png",
-      "status": "published",
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-09-27T18:13:04",
-      "createdAt": "2025-01-05T06:32:01Z"
     },
     {
       "id": "gems",
@@ -1452,22 +1784,6 @@
       "repoTopics": [],
       "lastCommit": "2026-05-14T21:06:57",
       "createdAt": "2026-05-14T21:07:06Z"
-    },
-    {
-      "id": "FreethrowEEG",
-      "title": "FreethrowEEG",
-      "oneLiner": "Recording EEG during freethrow basketball shooting",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://kylemath.github.io/FreethrowEEG/",
-      "githubUrl": "https://github.com/kylemath/FreethrowEEG",
-      "screenshot": "images/repos/FreethrowEEG-poster.jpg",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-05-03T20:32:40",
-      "createdAt": "2025-02-25T19:04:30Z"
     },
     {
       "id": "NumberblockToysPrint",

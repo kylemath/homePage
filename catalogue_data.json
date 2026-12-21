@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:59:02.597506+00:00",
+  "generatedAt": "2026-12-21T07:00:36.390975+00:00",
   "items": [
     {
       "id": "kylemath",
@@ -14,24 +14,104 @@
       "kind": "project",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-20T05:46:22",
+      "lastCommit": "2026-12-20T17:05:46",
       "createdAt": "2026-09-05T03:32:17Z"
     },
     {
-      "id": "quickNotes",
-      "title": "QuickNotes",
-      "oneLiner": "Quick note taking",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "http://kylemath.github.io/quickNotes/",
-      "githubUrl": "https://github.com/kylemath/quickNotes",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/quickNotes/main/screenshot.png",
+      "id": "Brainimation",
+      "title": "Brainimation",
+      "oneLiner": "Live code editor hooked to brainwaves",
+      "categories": [
+        "eeg",
+        "coding",
+        "web"
+      ],
+      "tags": [
+        "eeg",
+        "coding",
+        "web"
+      ],
+      "demoUrl": "https://kylemath.github.io/Brainimation/",
+      "githubUrl": "https://github.com/kylemath/Brainimation",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/Brainimation/main/screenshot.png",
       "status": "published",
-      "kind": "project",
+      "kind": "page",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-20T05:14:36",
-      "createdAt": "2026-12-20T05:13:36Z"
+      "lastCommit": "2026-12-20T06:45:18",
+      "createdAt": "2025-12-26T20:06:34Z"
+    },
+    {
+      "id": "EEGEdu",
+      "title": "EEGEdu",
+      "oneLiner": "An interactive website to learn about brain waves",
+      "categories": [
+        "eeg",
+        "education",
+        "neuroscience"
+      ],
+      "tags": [
+        "eeg",
+        "education",
+        "neuroscience"
+      ],
+      "demoUrl": "https://eegedu.com/",
+      "githubUrl": "https://github.com/kylemath/EEGEdu",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGEdu/master/screenshot.png",
+      "status": "published",
+      "kind": "page",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "bci",
+        "brain-waves",
+        "curriculum",
+        "data-analysis",
+        "data-visualization",
+        "ecg",
+        "educational",
+        "eeg",
+        "eeg-data",
+        "frequency-domain",
+        "js",
+        "muse",
+        "muse-data",
+        "muse-headsets",
+        "muse-lsl",
+        "neuroscience-methods",
+        "neurotech",
+        "openbci",
+        "plotting",
+        "react-native"
+      ],
+      "lastCommit": "2026-12-20T06:43:45",
+      "createdAt": "2019-11-28T19:14:15Z"
+    },
+    {
+      "id": "nehiyoMTB",
+      "title": "NehiyoMTB Trail Signs",
+      "oneLiner": "Nehiyawewin (Plains Cree) trail signs for Edmonton area mountain bike trails, 3D printed with bilingual syllabics",
+      "categories": [
+        "3dPrinting",
+        "wayfinding",
+        "cree",
+        "trails"
+      ],
+      "tags": [
+        "cree",
+        "3dprinting",
+        "trails",
+        "syllabics",
+        "bilingual"
+      ],
+      "demoUrl": "https://kylemath.github.io/nehiyoMTB",
+      "githubUrl": "https://github.com/kylemath/nehiyoMTB",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/nehiyoMTB/main/screenshot.png",
+      "status": "published",
+      "kind": "collection",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T06:27:50",
+      "createdAt": "2021-10-14T14:30:20Z"
     },
     {
       "id": "EEGFound",
@@ -65,8 +145,78 @@
         "project-science",
         "psychophysiology"
       ],
-      "lastCommit": "2026-12-20T03:26:00",
+      "lastCommit": "2026-12-20T06:09:26",
       "createdAt": "2026-12-18T21:56:27Z"
+    },
+    {
+      "id": "voice2print",
+      "title": "Voice2print",
+      "oneLiner": "An AI-assisted parametric 3D modeling project that uses voice prompting and natural language to generate custom OpenSCAD designs and 3D printable models. This repository contains a diverse collection of functional 3D printed parts created through conversational design with AI.",
+      "categories": [
+        "3dPrinting",
+        "AI"
+      ],
+      "tags": [
+        "3dPrinting",
+        "AI"
+      ],
+      "demoUrl": "https://kylemath.github.io/voice2print",
+      "githubUrl": "https://github.com/kylemath/voice2print",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/voice2print/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T05:59:54",
+      "createdAt": "2025-01-05T06:32:01Z"
+    },
+    {
+      "id": "homePage",
+      "title": "homePage",
+      "oneLiner": "Main homepage for kylemathewson.com and helper scripts",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://github.com/kylemath/homePage",
+      "githubUrl": "https://github.com/kylemath/homePage",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/homePage/main/screenshot.png",
+      "status": null,
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T05:59:46",
+      "createdAt": "2025-06-03T17:54:09Z"
+    },
+    {
+      "id": "SoccerScores",
+      "title": "SoccerScores",
+      "oneLiner": "U15 Boys EMSA standings, refreshed Saturday evenings",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://github.com/kylemath/SoccerScores",
+      "githubUrl": "https://github.com/kylemath/SoccerScores",
+      "screenshot": "",
+      "status": null,
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T05:57:52",
+      "createdAt": "2026-11-29T00:21:48Z"
+    },
+    {
+      "id": "quickNotes",
+      "title": "QuickNotes",
+      "oneLiner": "Quick note taking",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "http://kylemath.github.io/quickNotes/",
+      "githubUrl": "https://github.com/kylemath/quickNotes",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/quickNotes/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-20T05:14:36",
+      "createdAt": "2026-12-20T05:13:36Z"
     },
     {
       "id": "cantillate",
@@ -93,33 +243,6 @@
       "createdAt": "2026-07-17T19:02:01Z"
     },
     {
-      "id": "nehiyoMTB",
-      "title": "NehiyoMTB Trail Signs",
-      "oneLiner": "Nehiyawewin (Plains Cree) trail signs for Edmonton area mountain bike trails, 3D printed with bilingual syllabics",
-      "categories": [
-        "3dPrinting",
-        "wayfinding",
-        "cree",
-        "trails"
-      ],
-      "tags": [
-        "cree",
-        "3dprinting",
-        "trails",
-        "syllabics",
-        "bilingual"
-      ],
-      "demoUrl": "https://kylemath.github.io/nehiyoMTB",
-      "githubUrl": "https://github.com/kylemath/nehiyoMTB",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/nehiyoMTB/main/screenshot.png",
-      "status": "published",
-      "kind": "collection",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-20T02:54:09",
-      "createdAt": "2021-10-14T14:30:20Z"
-    },
-    {
       "id": "FreeThrowEEG",
       "title": "Free Throw Eeg",
       "oneLiner": "This program records your brain activity while shooting free throws, helping you understand your mental state during successful and unsuccessful shots.",
@@ -134,28 +257,6 @@
       "repoTopics": [],
       "lastCommit": "2026-12-20T02:51:29",
       "createdAt": "2025-02-25T19:04:30Z"
-    },
-    {
-      "id": "voice2print",
-      "title": "Voice2print",
-      "oneLiner": "An AI-assisted parametric 3D modeling project that uses voice prompting and natural language to generate custom OpenSCAD designs and 3D printable models. This repository contains a diverse collection of functional 3D printed parts created through conversational design with AI.",
-      "categories": [
-        "3dPrinting",
-        "AI"
-      ],
-      "tags": [
-        "3dPrinting",
-        "AI"
-      ],
-      "demoUrl": "https://kylemath.github.io/voice2print",
-      "githubUrl": "https://github.com/kylemath/voice2print",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/voice2print/main/screenshot.png",
-      "status": "published",
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-20T02:42:43",
-      "createdAt": "2025-01-05T06:32:01Z"
     },
     {
       "id": "MuseChromeExtension",
@@ -471,22 +572,6 @@
       "createdAt": "2026-05-14T20:51:23Z"
     },
     {
-      "id": "homePage",
-      "title": "homePage",
-      "oneLiner": "Main homepage for kylemathewson.com and helper scripts",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://github.com/kylemath/homePage",
-      "githubUrl": "https://github.com/kylemath/homePage",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/homePage/main/screenshot.png",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-19T05:59:41",
-      "createdAt": "2025-06-03T17:54:09Z"
-    },
-    {
       "id": "vision-modeling-course",
       "title": "Vision Modeling Course",
       "oneLiner": "Vision Modeling Course",
@@ -519,22 +604,6 @@
       "createdAt": "2026-10-11T08:02:00Z"
     },
     {
-      "id": "SoccerScores",
-      "title": "SoccerScores",
-      "oneLiner": "U15 Boys EMSA standings, refreshed Saturday evenings",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://github.com/kylemath/SoccerScores",
-      "githubUrl": "https://github.com/kylemath/SoccerScores",
-      "screenshot": "",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-13T14:15:11",
-      "createdAt": "2026-11-29T00:21:48Z"
-    },
-    {
       "id": "Psych302-305-KyleMathewson",
       "title": "Psych302-305-KyleMathewson",
       "oneLiner": "Test",
@@ -549,51 +618,6 @@
       "repoTopics": [],
       "lastCommit": "2026-12-13T03:56:51",
       "createdAt": "2026-09-01T22:38:56Z"
-    },
-    {
-      "id": "EEGEdu",
-      "title": "EEGEdu",
-      "oneLiner": "An interactive website to learn about brain waves",
-      "categories": [
-        "eeg",
-        "education",
-        "neuroscience"
-      ],
-      "tags": [
-        "eeg",
-        "education",
-        "neuroscience"
-      ],
-      "demoUrl": "https://eegedu.com/",
-      "githubUrl": "https://github.com/kylemath/EEGEdu",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGEdu/master/screenshot.png",
-      "status": "published",
-      "kind": "page",
-      "topicHierarchy": [],
-      "repoTopics": [
-        "bci",
-        "brain-waves",
-        "curriculum",
-        "data-analysis",
-        "data-visualization",
-        "ecg",
-        "educational",
-        "eeg",
-        "eeg-data",
-        "frequency-domain",
-        "js",
-        "muse",
-        "muse-data",
-        "muse-headsets",
-        "muse-lsl",
-        "neuroscience-methods",
-        "neurotech",
-        "openbci",
-        "plotting",
-        "react-native"
-      ],
-      "lastCommit": "2026-12-09T21:14:42",
-      "createdAt": "2019-11-28T19:14:15Z"
     },
     {
       "id": "MusicPlayer",
@@ -618,30 +642,6 @@
       "repoTopics": [],
       "lastCommit": "2026-11-24T22:03:32",
       "createdAt": "2026-02-27T07:20:14Z"
-    },
-    {
-      "id": "Brainimation",
-      "title": "Brainimation",
-      "oneLiner": "Live code editor hooked to brainwaves",
-      "categories": [
-        "eeg",
-        "coding",
-        "web"
-      ],
-      "tags": [
-        "eeg",
-        "coding",
-        "web"
-      ],
-      "demoUrl": "https://kylemath.github.io/Brainimation/",
-      "githubUrl": "https://github.com/kylemath/Brainimation",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/Brainimation/main/screenshot.png",
-      "status": "published",
-      "kind": "page",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-11-20T19:51:15",
-      "createdAt": "2025-12-26T20:06:34Z"
     },
     {
       "id": "dualsense-diagnostic-workbench",

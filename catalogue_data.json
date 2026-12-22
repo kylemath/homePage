@@ -1,6 +1,69 @@
 {
-  "generatedAt": "2026-12-21T07:00:36.390975+00:00",
+  "generatedAt": "2026-12-22T07:23:39.526061+00:00",
   "items": [
+    {
+      "id": "EEGFound",
+      "title": "EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models",
+      "oneLiner": "Empirical, psychometric, and white-box mechanistic audit of six open-weight EEG foundation models (up to 390M parameters and 800k pretraining hours) against modern psychophysiological pipelines across human EEG cohorts.",
+      "categories": [
+        "science",
+        "neuroscience",
+        "eeg",
+        "foundation-models",
+        "interpretability"
+      ],
+      "tags": [
+        "science",
+        "neuroscience",
+        "eeg",
+        "foundation-models",
+        "interpretability"
+      ],
+      "demoUrl": "https://github.com/kylemath/EEGFound",
+      "githubUrl": "https://github.com/kylemath/EEGFound",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGFound/main/screenshot.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [
+        "eeg",
+        "foundation-models",
+        "mechanistic-interpretability",
+        "neuroscience",
+        "project-science",
+        "psychophysiology"
+      ],
+      "lastCommit": "2026-12-22T05:09:28",
+      "createdAt": "2026-12-18T21:56:27Z"
+    },
+    {
+      "id": "magicGem",
+      "title": "Magic Gems: Geometry, Moments & Mechanics of Magic Squares",
+      "oneLiner": "Three-paper mathematical monograph, exact verification suites, and interactive 3D physics & fabrication studios for lifted magic squares",
+      "categories": [
+        "mathematics",
+        "geometry",
+        "physics",
+        "interactive",
+        "3d-printing"
+      ],
+      "tags": [
+        "magic-squares",
+        "convex-polyhedra",
+        "rigid-body-mechanics",
+        "mathematical-sculpture",
+        "papercraft"
+      ],
+      "demoUrl": "https://kylemath.github.io/magicGem/",
+      "githubUrl": "https://github.com/kylemath/magicGem",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/magicGem/main/paper_C_mechanics/figures/fig1_hero_gallery.png",
+      "status": "published",
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-22T05:09:26",
+      "createdAt": "2025-12-04T22:41:02Z"
+    },
     {
       "id": "kylemath",
       "title": "kylemath",
@@ -14,8 +77,24 @@
       "kind": "project",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-20T17:05:46",
+      "lastCommit": "2026-12-21T20:58:34",
       "createdAt": "2026-09-05T03:32:17Z"
+    },
+    {
+      "id": "homePage",
+      "title": "homePage",
+      "oneLiner": "Main homepage for kylemathewson.com and helper scripts",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://github.com/kylemath/homePage",
+      "githubUrl": "https://github.com/kylemath/homePage",
+      "screenshot": "https://raw.githubusercontent.com/kylemath/homePage/main/screenshot.png",
+      "status": null,
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-21T07:01:25",
+      "createdAt": "2025-06-03T17:54:09Z"
     },
     {
       "id": "Brainimation",
@@ -114,41 +193,6 @@
       "createdAt": "2021-10-14T14:30:20Z"
     },
     {
-      "id": "EEGFound",
-      "title": "EEGFound: Mechanistic and Psychometric Audit of Open EEG Foundation Models",
-      "oneLiner": "Empirical, psychometric, and white-box mechanistic audit of five open-weight EEG foundation models against modern psychophysiological pipelines across human EEG cohorts.",
-      "categories": [
-        "science",
-        "neuroscience",
-        "eeg",
-        "foundation-models",
-        "interpretability"
-      ],
-      "tags": [
-        "science",
-        "neuroscience",
-        "eeg",
-        "foundation-models",
-        "interpretability"
-      ],
-      "demoUrl": "https://github.com/kylemath/EEGFound",
-      "githubUrl": "https://github.com/kylemath/EEGFound",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/EEGFound/main/screenshot.png",
-      "status": "published",
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [
-        "eeg",
-        "foundation-models",
-        "mechanistic-interpretability",
-        "neuroscience",
-        "project-science",
-        "psychophysiology"
-      ],
-      "lastCommit": "2026-12-20T06:09:26",
-      "createdAt": "2026-12-18T21:56:27Z"
-    },
-    {
       "id": "voice2print",
       "title": "Voice2print",
       "oneLiner": "An AI-assisted parametric 3D modeling project that uses voice prompting and natural language to generate custom OpenSCAD designs and 3D printable models. This repository contains a diverse collection of functional 3D printed parts created through conversational design with AI.",
@@ -171,28 +215,12 @@
       "createdAt": "2025-01-05T06:32:01Z"
     },
     {
-      "id": "homePage",
-      "title": "homePage",
-      "oneLiner": "Main homepage for kylemathewson.com and helper scripts",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://github.com/kylemath/homePage",
-      "githubUrl": "https://github.com/kylemath/homePage",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/homePage/main/screenshot.png",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-20T05:59:46",
-      "createdAt": "2025-06-03T17:54:09Z"
-    },
-    {
       "id": "SoccerScores",
       "title": "SoccerScores",
       "oneLiner": "U15 Boys EMSA standings, refreshed Saturday evenings",
       "categories": [],
       "tags": [],
-      "demoUrl": "https://github.com/kylemath/SoccerScores",
+      "demoUrl": "https://kylemath.github.io/SoccerScores/",
       "githubUrl": "https://github.com/kylemath/SoccerScores",
       "screenshot": "",
       "status": null,
@@ -676,34 +704,6 @@
       ],
       "lastCommit": "2026-11-16T05:47:28",
       "createdAt": "2026-11-16T05:35:46Z"
-    },
-    {
-      "id": "magicGem",
-      "title": "Magic Gems: Geometry, Moments & Mechanics of Magic Squares",
-      "oneLiner": "Three-paper mathematical monograph, exact verification suites, and interactive 3D physics & fabrication studios for lifted magic squares",
-      "categories": [
-        "mathematics",
-        "geometry",
-        "physics",
-        "interactive",
-        "3d-printing"
-      ],
-      "tags": [
-        "magic-squares",
-        "convex-polyhedra",
-        "rigid-body-mechanics",
-        "mathematical-sculpture",
-        "papercraft"
-      ],
-      "demoUrl": "https://kylemath.github.io/magicGem/",
-      "githubUrl": "https://github.com/kylemath/magicGem",
-      "screenshot": "https://raw.githubusercontent.com/kylemath/magicGem/main/paper_C_mechanics/figures/fig1_hero_gallery.png",
-      "status": "published",
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-11-15T08:34:27",
-      "createdAt": "2025-12-04T22:41:02Z"
     },
     {
       "id": "BrainGames",

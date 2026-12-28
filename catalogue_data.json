@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:55:38.640216+00:00",
+  "generatedAt": "2026-12-28T07:51:24.245728+00:00",
   "items": [
     {
       "id": "kylemath",
@@ -14,7 +14,7 @@
       "kind": "project",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-26T17:34:03",
+      "lastCommit": "2026-12-27T17:56:08",
       "createdAt": "2026-09-05T03:32:17Z"
     },
     {
@@ -30,8 +30,24 @@
       "kind": "project",
       "topicHierarchy": [],
       "repoTopics": [],
-      "lastCommit": "2026-12-26T07:04:04",
+      "lastCommit": "2026-12-27T06:56:13",
       "createdAt": "2025-06-03T17:54:09Z"
+    },
+    {
+      "id": "SoccerScores",
+      "title": "SoccerScores",
+      "oneLiner": "U15 Boys EMSA standings, refreshed Saturday evenings",
+      "categories": [],
+      "tags": [],
+      "demoUrl": "https://kylemath.github.io/SoccerScores/",
+      "githubUrl": "https://github.com/kylemath/SoccerScores",
+      "screenshot": "",
+      "status": null,
+      "kind": "project",
+      "topicHierarchy": [],
+      "repoTopics": [],
+      "lastCommit": "2026-12-27T06:55:25",
+      "createdAt": "2026-11-29T00:21:48Z"
     },
     {
       "id": "magicGem",
@@ -237,22 +253,6 @@
       "repoTopics": [],
       "lastCommit": "2026-12-20T05:59:54",
       "createdAt": "2025-01-05T06:32:01Z"
-    },
-    {
-      "id": "SoccerScores",
-      "title": "SoccerScores",
-      "oneLiner": "U15 Boys EMSA standings, refreshed Saturday evenings",
-      "categories": [],
-      "tags": [],
-      "demoUrl": "https://kylemath.github.io/SoccerScores/",
-      "githubUrl": "https://github.com/kylemath/SoccerScores",
-      "screenshot": "",
-      "status": null,
-      "kind": "project",
-      "topicHierarchy": [],
-      "repoTopics": [],
-      "lastCommit": "2026-12-20T05:57:52",
-      "createdAt": "2026-11-29T00:21:48Z"
     },
     {
       "id": "quickNotes",
